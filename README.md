@@ -4,7 +4,7 @@
 
 A full-stack financial intelligence workspace with a precise ledger, reviewable statement imports, multi-currency reporting, budget alerts and savings goals. Financial writes happen on the server in PostgreSQL transactions. Visitors can explore a private, isolated synthetic demo without creating an account.
 
-**Deployment is intentionally on hold.** No public demo URL is claimed. Known dependency advisories must be resolved before public release.
+[Live demo](https://finscope-kohl.vercel.app)
 
 ## Run with Docker
 
@@ -133,8 +133,6 @@ Source files are parsed in the browser; raw files and original filenames are not
 Optional AI summaries send aggregate totals and category figures only, after a user request. Provider calls remain disabled without credentials. Rules-based insights are explicitly labeled and work locally without any AI integration.
 
 ## Deployment preparation
-
-Deployment is deferred until owner review. The application is compatible with a Node.js Next.js deployment on Vercel using a separate managed PostgreSQL database. Before release:
 
 1. Resolve dependency advisories and repeat the full verification suite.
 2. Connect the **personal** GitHub repository to a Vercel project.
