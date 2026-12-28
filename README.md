@@ -6,6 +6,16 @@ A full-stack financial intelligence workspace with a precise ledger, reviewable 
 
 **Deployment is intentionally on hold.** No public demo URL is claimed. Known dependency advisories must be resolved before public release.
 
+## Run with Docker
+
+From the repository root, run
+
+```sh
+docker compose up --build app
+```
+
+Open [http://127.0.0.1:3201](http://127.0.0.1:3201). Compose waits for PostgreSQL and applies migrations before starting Next.js. The database uses a named volume. Stop both services with `docker compose down`.
+
 ## Product
 
 - Multi-account ledger with original source currencies and explicit opening balances.
