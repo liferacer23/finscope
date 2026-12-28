@@ -20,7 +20,7 @@ jobs:
           POSTGRES_PASSWORD: finscope_ci
           POSTGRES_DB: finscope_test
         ports: ['5432:5432']
-        options: --health-cmd 'pg_isready -U finscope -d finscope_test' --health-interval 5s --health-timeout 3s --health-retries 10
+        options: --health-cmd "pg_isready -U finscope -d finscope_test" --health-interval 5s --health-timeout 3s --health-retries 10
     env:
       DATABASE_URL: postgresql://finscope:finscope_ci@127.0.0.1:5432/finscope_test?schema=public
       APP_URL: http://127.0.0.1:3201
