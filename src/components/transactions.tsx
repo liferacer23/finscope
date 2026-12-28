@@ -74,7 +74,7 @@ export function Transactions({
         title="Every move, in one place"
         description="Search your ledger. Follow the original amounts. Make the details yours."
       >
-        <a className="button secondary" href="/api/export">
+        <a className="button secondary" href="/api/export" download="finscope-transactions.csv">
           <Download size={16} />
           Export CSV
         </a>
